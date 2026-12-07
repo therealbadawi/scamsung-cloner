@@ -4,15 +4,7 @@ Clone any installed Android app into Samsung's **Dual Messenger** profile (e.g. 
 
 Built with **Jetpack Compose**, **Material 3 Expressive**, **Google Sans**, and a **Kotlin + Rust** hybrid native core. Inspired by [Creator54/dual-apps](https://github.com/Creator54/dual-apps).
 
-[العربية](#-العربية-arabic) · [Screenshots](#-screenshots) · [Features](#-features) · [Requirements](#-requirements) · [Build](#-build-from-source)
-
----
-
-## Screenshots
-
-| App List & Dual Status | App Details & Launch | Settings & Theme Accent |
-| :---: | :---: | :---: |
-| ![App List](docs/screenshots/home.jpg) | ![App Details](docs/screenshots/detail.jpg) | ![Settings](docs/screenshots/settings.jpg) |
+[العربية](#-العربية-arabic) · [Features](#-features) · [Requirements](#-requirements) · [Build](#-build-from-source)
 
 ---
 

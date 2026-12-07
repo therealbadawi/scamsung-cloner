@@ -1,0 +1,5 @@
+-keep class com.creator54.dualapps.hybrid.IShellService { *; }
+-keep class com.creator54.dualapps.hybrid.IShellService$Stub { *; }
+-keep class com.creator54.dualapps.hybrid.shizuku.ShellUserService { *; }
+-keep class com.creator54.dualapps.hybrid.nativecore.RustCore { *; }
+-keep class rikka.shizuku.** { *; }

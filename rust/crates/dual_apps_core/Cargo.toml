@@ -1,0 +1,11 @@
+[package]
+name = "dual_apps_core"
+version = "0.1.0"
+edition = "2021"
+description = "Native Rust core for Dual Apps Hybrid (parsing, shell quoting, session extraction, and fast package filtering)"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+jni = "0.21"

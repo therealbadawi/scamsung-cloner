@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Back cloned sad face (offset top-left, softer white) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#A7E3BC"
+        android:strokeWidth="5.5"
+        android:pathData="M45,25 A20,20 0 1,0 45,65 A20,20 0 1,0 45,25 Z" />
+    <!-- Green cutout behind front face so they separate cleanly -->
+    <path
+        android:fillColor="#0A8F3D"
+        android:pathData="M61,35 A26,26 0 1,0 61,87 A26,26 0 1,0 61,35 Z" />
+    <!-- Front bold white sad face (Scamsung Fonts style) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:pathData="M61,39 A22,22 0 1,0 61,83 A22,22 0 1,0 61,39 Z" />
+    <!-- Left tilted sad eyebrow/eye -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round"
+        android:pathData="M50,55.5 L56.5,52" />
+    <!-- Right tilted sad eyebrow/eye -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round"
+        android:pathData="M65.5,52 L72,55.5" />
+    <!-- Curved sad frown -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.6"
+        android:strokeLineCap="round"
+        android:pathData="M51,71 C53.5,63.5 68.5,63.5 71,71" />
+</vector>
